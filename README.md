@@ -4,6 +4,8 @@ A fast, simple grade calculator that opens over any tab. Weighted grades, letter
 # Find it on
 ***Microsoft Edge Add-ons Store:***
 *https://microsoftedge.microsoft.com/addons/detail/grade-calculator/obmdcaefigimmcamekmkenjfpjkfeiln*
+***Chrome Web Store:***
+*https://chromewebstore.google.com/detail/grade-calculator/kdikmpmgndmdlgaffaafdkbcfjemkobh*
 
 # Details:
 Grade Calculator opens right over the page you are on, so you can work out your grade without leaving your course portal, syllabus, or PDF.
